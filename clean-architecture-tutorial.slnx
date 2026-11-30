@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Project Path="MyAPI.API/MyAPI.API.csproj" Id="e31a2d48-d187-42f9-8ea6-babaae7c3cac" />
+  <Project Path="MyAPI.Application/MyAPI.Application.csproj" Id="416e4668-3e6a-420d-87be-8e7d3b36a30b" />
+  <Project Path="MyAPI.Core/MyAPI.Core.csproj" Id="447941e5-53c0-491a-87f7-9efcd8420adf" />
+  <Project Path="MyAPI.Infrastructure/MyAPI.Infrastructure.csproj" Id="94165d91-fcb9-4ee0-8a71-2e98532e0ca6" />
+</Solution>
